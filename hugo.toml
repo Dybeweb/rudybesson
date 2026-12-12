@@ -1,0 +1,56 @@
+baseURL = 'https://Dybeweb.github.io/'
+locale = 'fr-fr'
+title = 'Rudy Besson'
+theme = 'typo'
+
+[taxonomies]
+tag = 'tags'
+
+[params]
+# Meta description
+description = "Mon blog perso"
+
+# Appearance settings
+theme = 'auto'
+colorPalette = 'default'
+hideHeader = false
+
+# Intro on main page, content is markdown
+homeIntroTitle = 'Hi!'
+homeIntroContent = """
+My very long home intro
+"""
+
+# Breadcrumbs
+[params.breadcrumbs]
+enabled = true
+showCurrentPage = true
+home = "Home"
+
+# Social icons
+[[params.social]]
+name = "linkedin"
+url = "https://www.linkedin.com/in/rudybesson/"
+
+[[params.social]]
+name = "mail"
+url = "/contact"
+
+[[params.social]]
+name = "tumblr"
+url = "https://rudybesson.tumblr.com/"
+
+# Main menu pages
+
+[[params.menu]]
+name = "Contact"
+url = "/contact"
+
+[[params.menu]]
+name = "Mes articles"
+url = "/posts"
+
+# Syntax highlight on code blocks
+[markup]
+[markup.highlight]
+noClasses = false

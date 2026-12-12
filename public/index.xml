@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Home on Rudy Besson</title>
+		<link>http://localhost:1313/</link>
+		<description>Recent content in Home on Rudy Besson</description>
+		<generator>Hugo</generator>
+		<language>fr-fr</language>
+		
+		
+		
+		
+			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Contact</title>
+				<link>http://localhost:1313/contact/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/contact/</guid>
+				<description>&lt;p&gt;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&lt;figure class=&#34;&#34;&gt;&#xD;&#xA;&#xD;&#xA;    &#xD;&#xA;    &#xD;&#xA;      &#xD;&#xA;        &lt;div class=&#34;img-container&#34; style=&#34;--w: 493; --h: 493;&#34;&gt;&#xD;&#xA;            &lt;img loading=&#34;lazy&#34; alt=&#34;C&amp;rsquo;est moi&#34; src=&#34;http://localhost:1313/contact/me.jpg&#34; width=&#34;493&#34; height=&#34;493&#34;&gt;&#xD;&#xA;        &lt;/div&gt;&#xD;&#xA;      &#xD;&#xA;    &#xD;&#xA;&#xD;&#xA;    &#xD;&#xA;&lt;/figure&gt;&#xD;&#xA;&#xA;Pour me contacter, vous avez différentes façons :&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Via mon profil &lt;a href=&#34;http://www.linkedin.com/in/rudybesson/&#34;&gt;Linkedin&lt;/a&gt;.&lt;/li&gt;&#xA;&lt;li&gt;Via mon e-mail : &lt;a href=&#34;mailto:rudy@rudybesson.fr&#34;&gt;rudy@rudybesson.fr&lt;/a&gt;.&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+			</item>
+	</channel>
+</rss>
