@@ -25,7 +25,7 @@ My very long home intro
 [params.breadcrumbs]
 enabled = true
 showCurrentPage = true
-home = "Home"
+home = "Accueil"
 
 # Social icons
 [[params.social]]
@@ -33,15 +33,14 @@ name = "linkedin"
 url = "https://www.linkedin.com/in/rudybesson/"
 
 [[params.social]]
-name = "mail"
-url = "/contact"
+name = "email"
+url = "/contact/"
 
 [[params.social]]
 name = "tumblr"
 url = "https://rudybesson.tumblr.com/"
 
 # Main menu pages
-
 [[params.menu]]
 name = "Contact"
 url = "/contact"
